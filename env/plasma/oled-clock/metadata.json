@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Gábor Krisztián Girhiny"
+            }
+        ],
+        "Category": "Date and Time",
+        "Description": "Neon analog clock that is easy on OLED panels",
+        "Icon": "clock",
+        "Id": "nexus.oledclock",
+        "License": "Unlicense",
+        "Name": "OLED Clock",
+        "Version": "0.2.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

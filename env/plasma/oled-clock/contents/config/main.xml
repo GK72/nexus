@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <!-- 0 lines, 1 dots -->
+        <entry name="ringStyle" type="Int">
+            <default>0</default>
+            <min>0</min>
+            <max>1</max>
+        </entry>
+        <!-- 0 comet, 1 fill, 2 off -->
+        <entry name="ringEffect" type="Int">
+            <default>0</default>
+            <min>0</min>
+            <max>2</max>
+        </entry>
+        <!-- minutes -->
+        <entry name="cometLength" type="Int">
+            <default>40</default>
+            <min>5</min>
+            <max>60</max>
+        </entry>
+        <!-- 0 all, 1 quarters, 2 current hour, 3 none -->
+        <entry name="numbers" type="Int">
+            <default>0</default>
+            <min>0</min>
+            <max>3</max>
+        </entry>
+        <!-- 0 center, 1 below the center -->
+        <entry name="datePosition" type="Int">
+            <default>0</default>
+            <min>0</min>
+            <max>1</max>
+        </entry>
+        <!-- 0 day, 1 day and month, 2 none -->
+        <entry name="dateFormat" type="Int">
+            <default>0</default>
+            <min>0</min>
+            <max>2</max>
+        </entry>
+        <!-- 0 letters, 1 dots, 2 bar, 3 curved, 4 none -->
+        <entry name="weekdayStyle" type="Int">
+            <default>0</default>
+            <min>0</min>
+            <max>4</max>
+        </entry>
+        <entry name="fontFamily" type="String">
+            <default>Adwaita Sans</default>
+        </entry>
+        <entry name="showSeconds" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="blackFace" type="Bool">
+            <default>true</default>
+        </entry>
+        <!-- percent of the dial radius, as the other length -->
+        <entry name="hourLength" type="Int">
+            <default>54</default>
+            <min>40</min>
+            <max>95</max>
+        </entry>
+        <entry name="hourThickness" type="Int">
+            <default>10</default>
+            <min>1</min>
+            <max>16</max>
+        </entry>
+        <entry name="minuteLength" type="Int">
+            <default>75</default>
+            <min>40</min>
+            <max>95</max>
+        </entry>
+        <entry name="minuteThickness" type="Int">
+            <default>3</default>
+            <min>1</min>
+            <max>16</max>
+        </entry>
+        <!-- percent -->
+        <entry name="glow" type="Int">
+            <default>100</default>
+            <min>0</min>
+            <max>200</max>
+        </entry>
+        <!-- index into palettes of oled.js, the last one is custom -->
+        <entry name="palette" type="Int">
+            <default>0</default>
+            <min>0</min>
+            <max>4</max>
+        </entry>
+        <!-- degrees -->
+        <entry name="hueFrom" type="Int">
+            <default>186</default>
+            <min>0</min>
+            <max>720</max>
+        </entry>
+        <!-- degrees -->
+        <entry name="hueTo" type="Int">
+            <default>330</default>
+            <min>0</min>
+            <max>720</max>
+        </entry>
+        <entry name="drift" type="Bool">
+            <default>true</default>
+        </entry>
+        <!-- minutes; not 60, or each mark would light up in the same color every hour -->
+        <entry name="driftPeriod" type="Int">
+            <default>100</default>
+            <min>5</min>
+            <max>1440</max>
+        </entry>
+        <!-- 0 off, 1 brightness, 2 color, 3 both -->
+        <entry name="pulseMode" type="Int">
+            <default>3</default>
+            <min>0</min>
+            <max>3</max>
+        </entry>
+        <!-- minutes -->
+        <entry name="pulsePeriod" type="Int">
+            <default>60</default>
+            <min>5</min>
+            <max>1440</max>
+        </entry>
+        <entry name="pulseHour" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="brightness" type="Int">
+            <default>80</default>
+            <min>10</min>
+            <max>100</max>
+        </entry>
+        <!-- percent, of the marks and numbers that are not lit -->
+        <entry name="dimLevel" type="Int">
+            <default>50</default>
+            <min>0</min>
+            <max>100</max>
+        </entry>
+        <entry name="nightDimming" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="nightBrightness" type="Int">
+            <default>35</default>
+            <min>5</min>
+            <max>100</max>
+        </entry>
+        <entry name="nightStart" type="Int">
+            <default>22</default>
+            <min>0</min>
+            <max>23</max>
+        </entry>
+        <entry name="nightEnd" type="Int">
+            <default>7</default>
+            <min>0</min>
+            <max>23</max>
+        </entry>
+        <entry name="pixelShift" type="Bool">
+            <default>true</default>
+        </entry>
+        <!-- pixels, the farthest from the center in each direction -->
+        <entry name="shiftDistance" type="Int">
+            <default>20</default>
+            <min>1</min>
+            <max>60</max>
+        </entry>
+        <!-- pixels in 15 minutes -->
+        <entry name="shiftSpeed" type="Int">
+            <default>15</default>
+            <min>1</min>
+            <max>60</max>
+        </entry>
+    </group>
+</kcfg>
