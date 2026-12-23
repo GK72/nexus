@@ -9,8 +9,9 @@
 
 # shellcheck disable=SC2329  # the cases are called through tap::case
 set -euo pipefail
-# shellcheck source=../../tools/ci/nci-test.sh
-source "$(dirname "$(realpath "$0")")/../../tools/ci/nci-test.sh"
+ROOT="$(git -C "$(dirname "$0")" rev-parse --show-toplevel)"
+# shellcheck source=../../deps/yci/lib/tap.sh
+source "${ROOT}/deps/yci/lib/tap.sh"
 
 BUILD="$(realpath -m "${BUILD:-${TAP_ROOT}/build/debug}")"
 HEIMDALL="${HEIMDALL:-${BUILD}/heimdall/heimdall}"

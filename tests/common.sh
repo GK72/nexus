@@ -7,8 +7,9 @@
 #
 #   BUILD=build/release tests/function/btx.sh
 
-# shellcheck source=../tools/ci/nci-test.sh
-source "$(dirname "$(realpath "${BASH_SOURCE[0]}")")/../tools/ci/nci-test.sh"
+ROOT="$(git -C "$(dirname "${BASH_SOURCE[0]}")" rev-parse --show-toplevel)"
+# shellcheck source=../deps/yci/lib/tap.sh
+source "${ROOT}/deps/yci/lib/tap.sh"
 
 # Always trace, whatever the caller has: the descriptor test checks the trace log.
 export SPDLOG_LEVEL=trace

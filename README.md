@@ -19,7 +19,8 @@ baldr run -b Debug -t <target>
 ## Pipeline and Tests
 
 The CI pipeline runs locally: lint, file headers, build, unit tests, function tests and the
-documentation. See the nci book, [`doc/nci`](doc/nci/nci.adoc) (`tools/doc.sh doc/nci` renders it).
+documentation. It runs on [Ystre CI](https://ystre.github.io/yci), the `deps/yci` submodule: after a
+clone, `git submodule update --init`.
 
 ```bash
 ci/pipeline.sh                      # everything

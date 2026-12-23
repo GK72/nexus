@@ -6,8 +6,9 @@
 
 # shellcheck disable=SC2329  # the cases are called by tap::case
 set -euo pipefail
-# shellcheck source=../../tools/ci/nci-test.sh
-source "$(dirname "$(realpath "$0")")/../../tools/ci/nci-test.sh"
+ROOT="$(git -C "$(dirname "$0")" rev-parse --show-toplevel)"
+# shellcheck source=../../deps/yci/lib/tap.sh
+source "${ROOT}/deps/yci/lib/tap.sh"
 
 NEW_SCRIPT="${TAP_ROOT}/tools/new-script.sh"
 tap::require "${NEW_SCRIPT}"
