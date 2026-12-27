@@ -25,6 +25,9 @@
 #
 # NEXUS_SANDBOX_SHARE: a host directory to bind into the sandbox read-write at
 # the same path, even under the private /run (tmux.sh uses it for its socket).
+#
+# NEXUS_SANDBOX_GPU: set to 1 to make the graphics cards usable inside, off by
+# default. A bad shader can then hang the GPU, and the desktop with it.
 
 set -euo pipefail
 
@@ -84,6 +87,17 @@ add_mount() {
     fi
 }
 
+# add_gpu: the device files of NVIDIA's driver and of the kernel's (DRI)
+add_gpu() {
+    local device
+
+    for device in /dev/nvidia* /dev/dri; do
+        if [[ -e "${device}" ]]; then
+            args+=(--dev-bind "${device}" "${device}")
+        fi
+    done
+}
+
 for path in "${READ_ONLY[@]}"; do
     add_mount --ro-bind "${path}"
 done
@@ -94,6 +108,10 @@ done
 
 if [[ -n "${NEXUS_SANDBOX_SHARE:-}" ]]; then
     args+=(--bind "${NEXUS_SANDBOX_SHARE}" "${NEXUS_SANDBOX_SHARE}")
+fi
+
+if [[ "${NEXUS_SANDBOX_GPU:-}" == 1 ]]; then
+    add_gpu
 fi
 
 # Last, once every mount point exists: writes to anything unlisted fail loudly

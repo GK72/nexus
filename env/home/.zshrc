@@ -129,3 +129,4 @@ bindkey "\e[3~"   delete-char
 
 source ~/nxs/env/load.zsh
 source ~/.cenv  # custom env
+source ~/.tenv
