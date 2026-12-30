@@ -36,6 +36,18 @@ Directives for tools, such as `# shellcheck disable=`, are not comments in this 
 What spans several modules or files is documented in the User Guide or the Developer's Manual, not
 in one of the files.
 
+## Named values
+
+A value whose meaning is not obvious from where it is used gets a named constant.
+
+```cpp
+// Weak
+.ui_scale = 0.0f,
+
+// Strong
+.ui_scale = gfx::DesktopScale,
+```
+
 ## Blank lines
 
 Blank lines separate the steps of a function: its setup, each part of its work, and its result.
