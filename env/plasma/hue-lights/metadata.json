@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Gábor Krisztián Girhiny"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Toggles the Hue lights",
+        "Icon": "games-hint",
+        "Id": "nexus.huelights",
+        "License": "Unlicense",
+        "Name": "Hue Lights",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
